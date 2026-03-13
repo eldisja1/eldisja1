@@ -1,6 +1,6 @@
 ## Hi, I'm Eldisja Hadasa 👋
 
-AI Systems Engineer | Backend Developer | Building production-ready AI inference services and IoT platforms
+AI Systems • IoT Platforms • Backend Engineering • Computer Vision
 
 I design and build **production-oriented backend systems** focused on AI inference services, computer vision pipelines, and IoT data platforms.  
 My work emphasizes **scalability, containerization, resource-efficient inference, and production deployment practices**.
@@ -10,8 +10,8 @@ My work emphasizes **scalability, containerization, resource-efficient inference
 ## What I Build
 
 - AI inference microservices for computer vision workloads
-- Containerized backend services designed for production deployment
 - IoT telemetry ingestion pipelines using MQTT and relational databases
+- Containerized backend services designed for production deployment
 - Resource-efficient video and image processing systems
 
 ---
